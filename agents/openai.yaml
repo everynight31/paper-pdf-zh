@@ -1,0 +1,4 @@
+interface:
+  display_name: "论文原版式中文翻译"
+  short_description: "保持论文分栏和图表位置，生成可搜索的中文正文，按原图汉化插图并核对数据"
+  default_prompt: "请用 $paper-pdf-zh 把这篇论文翻译成中文版 PDF，保留原文排版，用原图汉化插图，核对公式、代码和数字。"
